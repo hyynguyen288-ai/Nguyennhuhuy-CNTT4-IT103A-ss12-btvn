@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        header{
+            display:flex;
+            padding:20px;
+            gap:20px;
+            align-items: center;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            background-color: aqua;
+            width:100%;
+
+        }
+        .logo{
+            color:#8F72BB;
+        }
+        nav a{
+            text-decoration: none;
+            color:black;
+            padding:10px;
+        }
+        header button{
+            padding:10px 20px;
+            color:white;
+            border-radius: 8px;
+            background-color: #0D6EFD;
+            border:1px;
+            margin-left: 29px;
+
+        }
+        header button:hover{
+            cursor:pointer;
+        }
+        header img{
+            width:30px;
+        }
+        @media (max-width:768px) {
+            nav{
+                display:none;
+            }
+            header{
+                justify-content:space-around ;
+            }
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h2 class="logo">📖 Edulearn</h2>
+        </div>
+        <div>
+            <nav>
+                <a href="">Trang chủ</a>
+                <a href="">Tính năng</a>
+                <a href="">Khóa học</a>
+                <a href="">Đánh giá</a>
+                <a href="">Bảng giá</a>
+                <a href="">FAQ</a>
+                <button>Bắt đầu ngay</button>
+            </nav>
+        </div>
+        <div>
+            
+        </div>
+        <div>
+            <img src="./menu-burger_48pt_2x.png">
+        </div>
+    </header>
+    
+</body>
+</html>

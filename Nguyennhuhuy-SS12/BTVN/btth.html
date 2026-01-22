@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        header{
+            background-color: #0B5FD9;
+            display:flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            color:white;
+            width:100%;
+
+
+        }
+        header div{
+            padding:20px 50px;
+
+        }
+        header input{
+            border-radius: 25px;
+            width:500px;
+            height:30px;
+            padding:20px;
+            border:0;
+            opacity:0.3;
+            outline:none;
+        }
+        header nav a{
+            text-decoration: none;
+            color:white;
+            padding:10px
+        }
+        header img{
+            width:30px;
+        }
+        .container{
+            padding:20px 100px;
+            background-color: #F4F7FC;
+            width:100%;
+
+        }
+        h2{
+            color:#0D6EFD
+        }
+        .item1{
+            background-color: white;
+            border-radius: 15px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            margin:40px 0;
+            padding:20px 40px;
+            flex-wrap: wrap;
+
+        }
+        .item2{
+            display:flex;
+            justify-content: space-around;
+            border-radius: 15px;
+            width:100%;
+            flex-wrap: wrap;
+            
+        }
+        .item2 img{
+            width:320px;
+            height:300px;
+            object-fit: cover;
+            border-radius: 15px 15px 0 0;
+
+        }
+        .detail1, .detail2{
+            padding:20px;
+        }
+        .detail1 button{
+            margin:20px 0;
+            width:280px;
+            color:white;
+            background-color: #0D6EFD;
+            border-radius: 8px;
+            border:0;
+            height:40px;
+        }
+        .detail2 button{
+            margin-top:20px;
+            width:450px;
+            color:white;
+            background-color: #0D6EFD;
+            border-radius: 8px;
+            border:0;
+            height:40px;
+        }
+        .course1{
+            background-color: white;
+            border-radius: 15px;
+            margin-top:20px;
+            margin-bottom:40px;
+            box-shadow:rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            transition:all 0.3s ease;
+        }
+        .item3{
+            display:flex;
+            justify-content: space-around;
+            border-radius: 15px;
+            width:100%;
+            margin-top:20px;
+            
+        }
+        .course2{
+            border-radius: 15px;
+            box-shadow:rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            transition:all 0.3s ease;
+            display:flex;
+            flex-wrap: wrap;
+
+        }
+        .item3 img{
+            width:490px;
+            height:200px;
+            object-fit:cover;
+            border-radius: 15px 15px 0 0;
+  margin-right: 0;
+  padding-right: 0;
+        }
+        .course1:hover, .course2:hover{
+            transform: translateY(-10px);
+        }
+        @media (max-width: 767px){
+            header input{
+                display:none;
+            }
+            header nav a{
+                display:none;
+
+            }
+            header{
+
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1 class="logo">Elearning</h1>
+        </div>
+        <div>
+            <input type="text" placeholder="Tìm khóa học...">
+        </div>
+        <div>
+            <nav>
+                <a href="">Khóa học</a>
+                <a href="">Tiến độ</a>
+                <a href="">Hồ sơ</a>
+            </nav>
+        </div>
+        <div>
+            <img src="./menu-burger_48pt_2x.png">
+        </div>
+    </header>
+    <section class="container">
+        <div class="item1">
+            <div>
+                <h1>Xin chào, bạn tôi!</h1>
+                <p>Chúc bạn học tập hiệu quả hôm nay</p>
+            </div>
+            <div>
+                <lable>Tiến độ tổng: 68%</lable><br>
+                <progress value="68" max="100">68%</progress>
+            </div>
+        </div>
+        <h2>Khóa học đang học</h2>
+        <div class="item2">
+            
+            <div>
+                <div class="course1">
+                    <img src="./att.ZZLQJHD70931dk7Qzq6aiyMvlkIxgygXvDZu9m0u1AM.jpg">
+                    <div class="detail1">
+                    <b>CSS Flexbox & Grid </b>
+                    <p class="gray">Hoàn thành: 85%</p>
+                    <button>Tiếp tục học</button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="course1">
+                    <img src="./IMG_4606.jpg">
+                    <div class="detail1">
+                    <b>JSCript cơ bản</b>
+                    <p>Hoàn thành: 42%</p>
+                    <button>Tiếp tục học</button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="course1">
+                    <img src="./IMG_4624.jpg">
+                    <div class="detail1">
+                    <b>Responsive Wb Design</b>
+                    <p>Hoàn thành: 95%</p>
+                    <button>Tiếp tục học</button>
+                     </div>
+                </div>
+            </div>
+        </div>
+        <h2>Khóa học gợi ý</h2>
+        <div class="item3">
+            <div class="course2">
+                <div>
+                    <img src="./IMG_6221.JPG">
+                </div>
+                <div class="detail2">
+                    <b>React cho người mới</b>
+                    <p>Bắt đầu ngay hôm nay</p>
+                    <button>Xem chi tiết</button>
+                </div>
+            </div>
+            <div class="course2">
+                <div>
+                    <img src="./IMG_6391.JPG">
+                </div>
+                <div class="detail2">
+                    <b>Python cơ bản</b>
+                    <p>Phù hợp beginner</p>
+                    <button>Xem chi tiết</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+</body>
+</html>
